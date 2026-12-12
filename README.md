@@ -1,8 +1,10 @@
 # Common tree for Meizu MediaTek devices (LineageOS 20.0)
 
+> Historical copy. The maintained branch is [ReMeizu/android_device_meizu_common · lineage-20.0](https://github.com/ReMeizu/android_device_meizu_common/tree/lineage-20.0).
+
 Shared by the Meizu MX6 (`m95`, MT6797), M5c (`m5c`, MT6737M) and M3 Note (`m3note`, MT6755) device trees.
 It goes to `device/meizu/common` through the local manifests in
-[android_local_manifests_meizu](https://github.com/nomorecoolnicknames/android_local_manifests_meizu).
+[android_local_manifests_meizu](https://github.com/ReMeizu/android_local_manifests_meizu).
 
 ## Platform patches
 
